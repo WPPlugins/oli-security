@@ -1,0 +1,63 @@
+Oli Security & 2FA - third-party code
+=====================================
+
+Oli Security & 2FA is distributed under the GNU General Public License, version 2 or
+later (see LICENSE). It includes code adapted from the projects below. Each adapted file
+names its source in its header.
+
+
+1. Two-Factor
+-------------
+
+Source:  https://github.com/WordPress/two-factor
+License: GPL-2.0-or-later
+Copyright: the Two-Factor contributors
+
+Used in: includes/two-factor/class-olisec-two-factor.php,
+         includes/two-factor/class-olisec-provider*.php
+
+The login interception, login nonce, rate limiting and provider logic (TOTP, backup
+codes, email codes) are adapted from this plugin. Names, hooks and storage keys are
+prefixed so both plugins can be installed side by side.
+
+
+2. QR Code generator library
+----------------------------
+
+Source:  https://www.nayuki.io/page/qr-code-generator-library
+License: MIT (GPL-compatible)
+
+Used in: includes/two-factor/class-olisec-qr-code.php (reduced PHP port: byte mode,
+         error correction level M, versions 1-20, SVG output)
+
+Copyright (c) Project Nayuki. (MIT License)
+https://www.nayuki.io/page/qr-code-generator-library
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+- The above copyright notice and this permission notice shall be included in
+  all copies or substantial portions of the Software.
+- The Software is provided "as is", without warranty of any kind, express or
+  implied, including but not limited to the warranties of merchantability,
+  fitness for a particular purpose and noninfringement. In no event shall the
+  authors or copyright holders be liable for any claim, damages or other
+  liability, whether in an action of contract, tort or otherwise, arising from,
+  out of or in connection with the Software or the use or other dealings in the
+  Software.
+
+
+3. zxcvbn-php
+-------------
+
+Source:  https://github.com/bjeavons/zxcvbn-php (v1.4.2)
+License: MIT (GPL-compatible)
+
+Used in: includes/lib/zxcvbn-php/ (vendored without Composer in the distributed
+         plugin), called from includes/class-olisec-password-policy.php
+
+A PHP port of Dropbox’s zxcvbn password strength estimator. Local patches and
+loading notes are documented in includes/lib/zxcvbn-php/README.md.

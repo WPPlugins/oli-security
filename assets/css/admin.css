@@ -1,0 +1,151 @@
+.olisec-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+	gap: 16px;
+	margin: 20px 0;
+}
+
+.olisec-card,
+.olisec-box {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 12px 16px;
+}
+
+.olisec-box {
+	margin: 20px 0;
+	max-width: 960px;
+}
+
+.olisec-card h2,
+.olisec-box h2 {
+	margin-top: 0.5em;
+	font-size: 1.1em;
+}
+
+.olisec-inline-form {
+	display: inline-block;
+	margin-right: 6px;
+}
+
+.olisec-locked {
+	color: #996800;
+}
+
+.olisec-warning {
+	color: #b32d2e;
+	font-weight: 600;
+}
+
+.olisec-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 10px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.olisec-ok {
+	color: #00650c;
+}
+
+.olisec-badge-exec {
+	margin-left: 6px;
+	background: #fcf0f1;
+	color: #8a2424;
+}
+
+.olisec_findings .column-path {
+	width: 40%;
+}
+
+.olisec_findings .column-path code {
+	word-break: break-all;
+}
+
+.olisec-on {
+	background: #edfaef;
+	color: #00650c;
+}
+
+.olisec-off {
+	background: #fcf0f1;
+	color: #8a2424;
+}
+
+.olisec-qr svg {
+	border: 1px solid #dcdcde;
+	background: #fff;
+}
+
+.olisec-secret {
+	font-size: 14px;
+	letter-spacing: 1px;
+}
+
+.olisec-codes {
+	columns: 2;
+	max-width: 420px;
+}
+
+.olisec-paths {
+	max-height: 240px;
+	overflow: auto;
+}
+
+.olisec-filters input,
+.olisec-filters select {
+	margin-right: 4px;
+}
+
+.olisec-severity-warning {
+	color: #996800;
+	font-weight: 600;
+}
+
+.olisec-severity-error {
+	color: #d63638;
+	font-weight: 600;
+}
+
+.olisec-severity-critical,
+.olisec-required {
+	color: #b32d2e;
+	font-weight: 600;
+}
+
+.olisec-grade {
+	font-size: 2em;
+	line-height: 1.2;
+	margin: 0.4em 0 0;
+}
+
+.olisec-headers-table {
+	margin-top: 12px;
+}
+
+.olisec-headers-table code {
+	word-break: break-all;
+}
+
+.olisec-headers-table details {
+	margin-top: 6px;
+}
+
+.olisec-key-setup {
+	margin: 12px 0;
+	max-width: 960px;
+	color: #50575e;
+}
+
+.olisec-key-setup > summary {
+	cursor: pointer;
+}
+
+.olisec-key-setup[open] {
+	padding: 8px 12px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+}

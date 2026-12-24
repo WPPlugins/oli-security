@@ -1,0 +1,24 @@
+/* Oli Security anti-bot fields. */
+.olisec-ab {
+	margin: 0 0 1em;
+}
+.olisec-ab-hp {
+	position: absolute !important;
+	left: -10000px !important;
+	top: auto !important;
+	width: 1px !important;
+	height: 1px !important;
+	overflow: hidden !important;
+}
+.olisec-ab-widget {
+	min-height: 65px;
+}
+.olisec-ab-notice,
+.olisec-ab-noscript {
+	color: #b32d2e;
+	margin: 0.5em 0 0;
+}
+#login .olisec-ab-widget {
+	transform-origin: 0 0;
+	max-width: 100%;
+}
